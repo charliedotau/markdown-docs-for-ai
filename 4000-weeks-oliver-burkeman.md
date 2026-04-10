@@ -53,7 +53,7 @@ Of course, nobody needs telling that there isn't enough time. We're obsessed by 
 # References
 
 1. [Oliver Burkeman's Four Thousand Weeks: Time Management for Mortals](https://www.goodreads.com/en/book/show/54785515-four-thousand-weeks) 
-1. [Four Thousand Weeks paperback listing][https://www.penguin.com.au/books/four-thousand-weeks-9781784704001]
+1. [Four Thousand Weeks paperback listing](https://www.penguin.com.au/books/four-thousand-weeks-9781784704001)
 
 
 
