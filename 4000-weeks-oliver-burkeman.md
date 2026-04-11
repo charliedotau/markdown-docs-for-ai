@@ -1,7 +1,7 @@
 
-# 9 Key Themes from Oliver Burkeman's Four Thousand Weeks
+# 10 Key Themes from Oliver Burkeman's Four Thousand Weeks
 
-9 key themes, according to Claude, from Oliver Burkeman's Four Thousand Weeks: Time Management for Mortals:
+10 key themes, according to Claude, from Oliver Burkeman's Four Thousand Weeks: Time Management for Mortals:
 
 ## The efficiency trap
 
@@ -18,6 +18,10 @@ You'll live roughly 4,000 weeks if you're lucky. Confronting that number isn't d
 ## Busyness as avoidance
 
 Filling your schedule is often a way of avoiding the harder question of what actually matters.
+
+## Productive Procrastination
+
+Some things deserve to be procrastinated on, indefinitely, because time is finite and saying yes to them would crowd out what actually matters. 
 
 ## Choosing means losing
 
