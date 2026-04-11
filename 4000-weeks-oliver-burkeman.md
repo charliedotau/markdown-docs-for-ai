@@ -19,7 +19,7 @@ You'll live roughly 4,000 weeks if you're lucky. Confronting that number isn't d
 
 Filling your schedule is often a way of avoiding the harder question of what actually matters.
 
-## Productive Procrastination
+## Productive procrastination
 
 Some things deserve to be procrastinated on, indefinitely, because time is finite and saying yes to them would crowd out what actually matters. 
 
